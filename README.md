@@ -3,15 +3,15 @@
 <p align="center">
   <strong>Ramindu Walgama</strong><sup>a</sup>,
   <strong>Sathiyamohan Nishankara</strong><sup>b</sup>,
-  <strong>Pubudu Sanjeewanii</strong><sup>c</sup>,
-  <strong>Asanka Perera</strong><sup>d</sup>
+  <strong>Asanka Perera</strong><sup>c</sup>
+  <strong>Pubudu Sanjeewani</strong><sup>d</sup>,
 </p>
 
 <p align="center">
   <sup>a</sup> Informatics Institute of Technology, Colombo, Sri Lanka<br>
   <sup>b</sup> Faculty of Engineering, University of Moratuwa, Sri Lanka<br>
-  <sup>c</sup> School of Computing Technologies, RMIT University, Melbourne, Australia<br>
-  <sup>d</sup> School of Engineering &amp; Digital Technologies, University of Southern Queensland, Brisbane, Australia
+  <sup>c</sup> School of Engineering &amp; Digital Technologies, University of Southern Queensland, Brisbane, Australia<br>
+  <sup>d</sup> School of Computing Technologies, RMIT University, Melbourne, Australia<br>
 </p>
 
 ---
